@@ -21,6 +21,56 @@
     @apply whitespace-nowrap text-blue-900 dark:text-blue-200;
 }
 
+.markdown .msr605x-guide {
+    @apply text-base leading-relaxed;
+}
+
+.msr605x-guide > header > p {
+    @apply mt-3 max-w-prose;
+}
+
+.msr605x-guide > section {
+    @apply mt-8 border-t border-gray-200 pt-6 dark:border-gray-800;
+}
+
+.markdown .msr605x-guide h1 {
+    @apply text-3xl leading-tight sm:text-4xl;
+}
+
+.markdown .msr605x-guide h2 {
+    @apply mt-0 text-xl font-bold;
+}
+
+.msr605x-guide > section > p,
+.msr605x-guide > section > ul,
+.msr605x-guide > section > ol {
+    @apply mt-2;
+}
+
+.markdown .msr605x-guide a {
+    @apply whitespace-normal break-words;
+}
+
+.markdown .msr605x-guide a.msr605x-download {
+    @apply flex flex-col gap-1 px-4 py-3 no-underline hover:bg-blue-50
+        dark:hover:bg-gray-800
+        sm:flex-row sm:items-center sm:justify-between sm:gap-4;
+}
+
+.markdown .msr605x-guide a.msr605x-download:focus-visible {
+    outline: 2px solid #3b82f6;
+    outline-offset: -2px;
+}
+
+.msr605x-download-label {
+    @apply text-sm font-semibold underline;
+}
+
+.msr605x-guide .msr605x-video {
+    aspect-ratio: 16 / 9;
+    height: auto;
+}
+
 a {
     @apply text-blue-900 dark:text-blue-200;
 }
