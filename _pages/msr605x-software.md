@@ -6,13 +6,11 @@ permalink: /msr605x-software/
 software_name: EasyMSR USB for MSR605X
 operating_system: Android
 download_url: https://play.google.com/store/apps/details?id=net.easymsr.usb
-windows_download_url: https://deftun.oss-us-east-1.aliyuncs.com/windows.zip
-mac_download_url: https://deftun.oss-us-east-1.aliyuncs.com/mac_msrx_v1.8.zip
 include_in_footer: true
 last_modified_at: 2026-12-15
 ---
 
-<article class="msr605x-guide" markdown="1">
+<article class="msr-download-guide" markdown="1">
 <header markdown="1">
 
 # MSR605X Software Download
@@ -27,26 +25,26 @@ Choose software for your **wired MSR605X USB reader/writer**. Android uses the E
 {: #official-msr605x-software-download }
 
 <div class="mt-3 overflow-hidden rounded-lg border border-gray-300 divide-y divide-gray-200 bg-white dark:border-gray-700 dark:divide-gray-700 dark:bg-gray-900" markdown="0">
-  <a class="msr605x-download" href="{{ site.usb_android_download | escape }}">
+  <a class="msr-platform-download" href="{{ site.usb_android_download | escape }}">
     <span>
       <strong class="block">Android</strong>
       <span class="block text-sm text-gray-700 dark:text-gray-300">EasyMSR USB · Requires USB OTG</span>
     </span>
-    <span class="msr605x-download-label">Get it on Google Play <span aria-hidden="true">↗</span></span>
+    <span class="msr-platform-download-label">Get it on Google Play <span aria-hidden="true">↗</span></span>
   </a>
-  <a class="msr605x-download" href="{{ page.windows_download_url | escape }}">
+  <a class="msr-platform-download" href="{{ site.deftun_windows_download | escape }}">
     <span>
       <strong class="block">Windows</strong>
       <span class="block text-sm text-gray-700 dark:text-gray-300">Deftun software · ZIP archive</span>
     </span>
-    <span class="msr605x-download-label">Download Windows ZIP <span aria-hidden="true">↓</span></span>
+    <span class="msr-platform-download-label">Download Windows ZIP <span aria-hidden="true">↓</span></span>
   </a>
-  <a class="msr605x-download" href="{{ page.mac_download_url | escape }}">
+  <a class="msr-platform-download" href="{{ site.deftun_mac_download | escape }}">
     <span>
       <strong class="block">macOS</strong>
       <span class="block text-sm text-gray-700 dark:text-gray-300">Deftun software · ZIP archive</span>
     </span>
-    <span class="msr605x-download-label">Download macOS ZIP <span aria-hidden="true">↓</span></span>
+    <span class="msr-platform-download-label">Download macOS ZIP <span aria-hidden="true">↓</span></span>
   </a>
 </div>
 
@@ -79,7 +77,7 @@ You need an Android phone or tablet with **USB host (OTG)** support and a compat
 
 Watch TCool’s EasyMSR USB tutorial for a visual walkthrough of using the MSR605X with an Android phone.
 
-<iframe class="msr605x-video mt-3 block w-full max-w-2xl rounded-md border-0 bg-gray-900"
+<iframe class="msr-tutorial-video mt-3 block w-full max-w-2xl rounded-md border-0 bg-gray-900"
         width="560" height="315"
         src="https://www.youtube.com/embed/4jRS1RN0BjE?si=ukAbarOvJOXEI146"
         title="How to use the MSR605X with an Android phone | EasyMSR USB tutorial"
