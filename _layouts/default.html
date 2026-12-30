@@ -27,8 +27,8 @@
     <meta name="description" content="{{ page.description }}">
   {%- endif -%}
 
-  {% if site.app_id %}
-  <meta name="apple-itunes-app" content="app-id={{ site.app_id }}">
+  {% if page.app_id or site.app_id %}
+  <meta name="apple-itunes-app" content="app-id={{ page.app_id | default: site.app_id }}">
   {% endif %}
   <link rel="shortcut icon" href="{{ site.favicon | relative_url }}" type="image/x-icon">
 
@@ -61,6 +61,7 @@
   </script>
   {% endif %}
 
+  {% unless page.disable_google_ads %}
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-10944333226">
 </script>
@@ -71,6 +72,7 @@
 
   gtag('config', 'AW-10944333226');
 </script>
+  {% endunless %}
 </head>
 
 {{ content }}

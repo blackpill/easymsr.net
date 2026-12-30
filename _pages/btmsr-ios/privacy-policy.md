@@ -1,4 +1,6 @@
 ---
+app_id: 6745852846
+disable_google_ads: true
 layout: page
 title: BTMSR iOS Privacy Policy
 description: Privacy Policy for the BTMSR iOS app.
