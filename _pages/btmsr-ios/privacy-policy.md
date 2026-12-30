@@ -9,7 +9,7 @@ permalink: /btmsr-ios/privacy-policy/
 <main class="max-w-3xl m-auto px-6 py-12 sm:py-20">
     <p class="text-sm font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-4">BTMSR for iOS</p>
     <h1 class="text-4xl sm:text-5xl font-bold mb-5">Privacy Policy</h1>
-    <p class="text-lg text-gray-600 dark:text-gray-300 mb-12">Last updated: August 25, 2026</p>
+    <p class="text-lg text-gray-600 dark:text-gray-300 mb-12">Last updated: December 30, 2026</p>
 
     <div class="space-y-10 leading-8">
         <section>
@@ -23,6 +23,11 @@ permalink: /btmsr-ios/privacy-policy/
         <section>
             <h2 class="text-2xl font-bold mb-3">How your data is handled</h2>
             <p>Card data and exported record files are processed locally on your device. BTMSR does not sell personal information, use card data for advertising, or transmit card data to our servers.</p>
+        </section>
+        <section>
+            <h2 class="text-2xl font-bold mb-3">Declared age range</h2>
+            <p>Starting with version 1.1.2, BTMSR requests your age range from iOS only when the system indicates that sharing is required under applicable law. BTMSR does not ask for your date of birth.</p>
+            <p class="mt-4">BTMSR keeps the age range only in memory on your device during the session. We do not log it, share it with analytics services, or upload it to a server. If no age range is available, BTMSR treats it as unknown. Your age range does not affect Bluetooth connections, local card reading or writing, record imports or exports, or membership benefits.</p>
         </section>
         <section>
             <h2 class="text-2xl font-bold mb-3">Purchases</h2>
